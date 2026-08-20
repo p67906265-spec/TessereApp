@@ -29,5 +29,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: LeMieTessere-v1.0-debug
+          name: LeMieTessere-v1.1-debug
           path: app/build/outputs/apk/debug/app-debug.apk
